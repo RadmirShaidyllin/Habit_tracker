@@ -1,2 +1,30 @@
-.venv
-.idea
+# Байт-код Python и кэш
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Окружение (Virtual Environment)
+.venv/
+venv/
+env/
+
+# Конфиденциальные данные (Пароли, ключи)
+.env
+.env.*
+!.env.example  # Пример конфига оставляем для Git
+
+# IDE (PyCharm, VS Code)
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# База данных (если используете Docker или SQLite локально)
+postgres_data/
+*.sqlite3
+
+# Alembic
+alembic.ini
+alembic/__pycache__/
